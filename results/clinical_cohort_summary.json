@@ -1,0 +1,132 @@
+{
+  "dataset": "GSE151511 (Deng et al., Nature Medicine 2020)",
+  "n_genes": 18238,
+  "patients": [
+    {
+      "id": "ac05",
+      "gsm": "GSM4579895",
+      "response": "CR",
+      "histology": "tFL",
+      "n_cells_raw": 1822,
+      "n_cells_qc": 1732,
+      "signatures": {
+        "Stemness_Memory": 0.4657,
+        "Exhaustion_Dysfunction": 0.4047,
+        "TRM_Signature": 0.5591,
+        "Effector_Cytotoxicity": 1.8298
+      }
+    },
+    {
+      "id": "ac08",
+      "gsm": "GSM4579898",
+      "response": "CR",
+      "histology": "PMBCL",
+      "n_cells_raw": 3732,
+      "n_cells_qc": 3724,
+      "signatures": {
+        "Stemness_Memory": 0.4386,
+        "Exhaustion_Dysfunction": 0.3259,
+        "TRM_Signature": 0.444,
+        "Effector_Cytotoxicity": 1.6369
+      }
+    },
+    {
+      "id": "ac09",
+      "gsm": "GSM4579899",
+      "response": "CR",
+      "histology": "DLBCL",
+      "n_cells_raw": 4534,
+      "n_cells_qc": 4461,
+      "signatures": {
+        "Stemness_Memory": 0.4927,
+        "Exhaustion_Dysfunction": 0.2143,
+        "TRM_Signature": 0.4377,
+        "Effector_Cytotoxicity": 1.2601
+      }
+    },
+    {
+      "id": "ac12",
+      "gsm": "GSM4579902",
+      "response": "CR",
+      "histology": "DLBCL",
+      "n_cells_raw": 3587,
+      "n_cells_qc": 3266,
+      "signatures": {
+        "Stemness_Memory": 0.9128,
+        "Exhaustion_Dysfunction": 0.2438,
+        "TRM_Signature": 0.5148,
+        "Effector_Cytotoxicity": 1.2663
+      }
+    },
+    {
+      "id": "ac03",
+      "gsm": "GSM4579893",
+      "response": "PD",
+      "histology": "DLBCL",
+      "n_cells_raw": 4476,
+      "n_cells_qc": 4459,
+      "signatures": {
+        "Stemness_Memory": 0.5273,
+        "Exhaustion_Dysfunction": 0.3164,
+        "TRM_Signature": 0.5391,
+        "Effector_Cytotoxicity": 1.2478
+      }
+    },
+    {
+      "id": "ac04",
+      "gsm": "GSM4579894",
+      "response": "PD",
+      "histology": "DLBCL",
+      "n_cells_raw": 2832,
+      "n_cells_qc": 2801,
+      "signatures": {
+        "Stemness_Memory": 0.3376,
+        "Exhaustion_Dysfunction": 0.3114,
+        "TRM_Signature": 0.433,
+        "Effector_Cytotoxicity": 1.6681
+      }
+    },
+    {
+      "id": "ac11",
+      "gsm": "GSM4579901",
+      "response": "PD",
+      "histology": "tFL",
+      "n_cells_raw": 6665,
+      "n_cells_qc": 6539,
+      "signatures": {
+        "Stemness_Memory": 0.3959,
+        "Exhaustion_Dysfunction": 0.415,
+        "TRM_Signature": 0.6222,
+        "Effector_Cytotoxicity": 1.7553
+      }
+    },
+    {
+      "id": "ac22",
+      "gsm": "GSM4579912",
+      "response": "PD",
+      "histology": "DLBCL",
+      "n_cells_raw": 5756,
+      "n_cells_qc": 5478,
+      "signatures": {
+        "Stemness_Memory": 0.4966,
+        "Exhaustion_Dysfunction": 0.4527,
+        "TRM_Signature": 0.5294,
+        "Effector_Cytotoxicity": 1.4493
+      }
+    }
+  ],
+  "cohort_means": {
+    "CR": {
+      "Stemness_Memory": 0.5774455070495605,
+      "Exhaustion_Dysfunction": 0.29714863354133236,
+      "TRM_Signature": 0.4888942763209343,
+      "Effector_Cytotoxicity": 1.4982579627207346
+    },
+    "PD": {
+      "Stemness_Memory": 0.43932899501588607,
+      "Exhaustion_Dysfunction": 0.37388716927833027,
+      "TRM_Signature": 0.53090671982084,
+      "Effector_Cytotoxicity": 1.5301228484937124
+    }
+  }
+}
