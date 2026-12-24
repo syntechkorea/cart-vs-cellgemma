@@ -9,7 +9,7 @@
 [![Dataset](https://img.shields.io/badge/Dataset-GSE151511_(Nature_Medicine_2020)-4F46E5?style=flat-square)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151511)
 [![Hardware](https://img.shields.io/badge/Local-Apple_Silicon_(24GB)-1E293B?style=flat-square)](#환경-설정-및-재현)
 
-[문제 정의](#문제-정의-제1원칙으로-본-car-t의-병목) · [핵심 결과](#핵심-결과-요약) · [파이프라인](#파이프라인-개요) · [임상 코호트](#임상-코호트-분석) · [벤치마크](#문헌-기반-벤치마크-검증) · [가상 스크리닝](#역중개-가상-섭동-스크리닝) · [한계 및 검증](#한계점과-wet-lab-검증-계획) · [실행 방법](#환경-설정-및-재현)
+[문제 정의](#문제-정의-제1원칙으로-본-car-t의-병목) · [핵심 결과](#핵심-결과-요약) · [파이프라인](#파이프라인-개요) · [임상 코호트](#임상-코호트-분석) · [벤치마크](#문헌-기반-벤치마크-검증) · [가상 스크리닝](#역중개-가상-섭동-스크리닝) · [반복 검증](#반복-재현성-검증-n5-및-유전자-근거) · [한계 및 검증](#한계점과-wet-lab-검증-계획) · [실행 방법](#환경-설정-및-재현)
 
 </div>
 
@@ -131,6 +131,26 @@ flowchart LR
 
 ---
 
+## 반복 재현성 검증 (n=5) 및 유전자 근거
+
+> 검증 스크립트: [`src/run_replicates.py`](src/run_replicates.py) · 결과 JSON: [`results/replicate_validation_n5.json`](results/replicate_validation_n5.json)
+
+CellGemma 추론은 확률적 샘플링(`temperature=0.7`)을 사용하므로, 단일 실행(`n=1`)의 우연한 변동 가능성을 확인하기 위해 핵심 3개 조건(`TET2 KO`, `PTPN2 KO`, `FOXO1 KO`)을 **각 5회 독립 반복** (`n=5`)해 평균 ± 표준편차와 Welch t-test 유의성을 검증했습니다.
+
+<p align="center">
+  <img src="figures/fig5_replicate_validation.png" alt="n=5 반복 재현성 검증" width="94%" />
+  <br />
+  <sub><b>Fig 5. 핵심 3조건 5회 반복 재현성 검증 (n=5, mean ± SD)</b> — <code>TET2 KO</code>는 5회 모두 양의 Stemness와 종합 점수를 유지하며 <code>FOXO1 KO</code> 대조군 대비 통계적으로 유의하게 높았습니다(Welch p = 0.019 / 0.017). 반면 <code>PTPN2 KO</code>는 단일 실행 대비 높은 샘플링 분산이 확인되었습니다.</sub>
+</p>
+
+| 조건 (n=5) | Δ Stemness (Mean ± SD) | 종합 점수 (Mean ± SD) | Stage 1 순전환 (Mean ± SD) | 반복 상위 상승 유전자 (Gene-Level Evidence) |
+| :--- | :---: | :---: | :---: | :--- |
+| **TET2 KO** (Positive) | `+0.1095 ± 0.0523` | `+0.0879 ± 0.0496` | `−15.4 ± 18.1` | 18,238개 중 **`TCF7`(#1) · `CCR7`(#2)** (초기 스크린) 및 **`IL7R`(#1, 3/5회) · `TCF7`** 반복 출현 |
+| **PTPN2 KO** (신규 후보) | `+0.0412 ± 0.0226` | `−0.0571 ± 0.0725` | `+3.0 ± 31.6` | `n=1`에서는 1위(`+46`)였으나 `n=5`에서 큰 분산 확인 → 다중 반복 필터링 필요성 입증 |
+| **FOXO1 KO** (LoF 대조) | `+0.0248 ± 0.0185` | `+0.0061 ± 0.0279` | `−6.6 ± 14.0` | `TET2` 대비 Stemness(`p = 0.0191`) · 종합 점수(`p = 0.0169`) 모두 유의하게 낮음 |
+
+---
+
 ## 한계점과 Wet-lab 검증 계획
 
 | 확인된 한계 | 원인 | Wet-lab 검증 계획 |
@@ -150,16 +170,21 @@ flowchart LR
 │   ├── prepare_cart_data.py      # GSE151511 임상 CAR-T scRNA-seq 다운로드 및 전처리
 │   ├── run_benchmark.py          # 문헌 기반 Positive/Negative Control 벤치마크
 │   ├── run_virtual_screen.py     # 단일 KO · 2중 KO · 사이토카인 가상 스크리닝
-│   └── generate_figures.py       # 포트폴리오 핵심 Figure 4장 생성
+│   ├── run_replicates.py         # 핵심 3조건 n=5 반복 재현성 및 통계 검증
+│   ├── generate_figures.py       # 포트폴리오 핵심 Figure 1~4 생성
+│   └── generate_fig5.py          # n=5 반복 검증 에러바 Figure 5 생성
 ├── figures/
 │   ├── fig1_clinical_cohort.png
 │   ├── fig2_positive_control_benchmark.png
 │   ├── fig3_virtual_screen_landscape.png
-│   └── fig4_dual_ko_buffering_and_stage1.png
+│   ├── fig4_dual_ko_buffering_and_stage1.png
+│   └── fig5_replicate_validation.png
 ├── results/
 │   ├── clinical_cohort_summary.json
+│   ├── smoke_test_prdm1_k562.json
 │   ├── step4_benchmark_results.json (.npz)
-│   └── step5_virtual_screen_results.json (.npz)
+│   ├── step5_virtual_screen_results.json (.npz)
+│   └── replicate_validation_n5.json
 ├── pyproject.toml
 ├── uv.lock
 └── README.md

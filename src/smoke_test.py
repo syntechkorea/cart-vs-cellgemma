@@ -57,7 +57,7 @@ def main() -> None:
         print(f"  {res.genes[idx]:10s}  LFC = {lfc[idx]:+.4f}")
 
     # Save smoke test result
-    out_path = Path("results/smoke_test_prdm1_jurkat.json")
+    out_path = Path("results/smoke_test_prdm1_k562.json")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(
         json.dumps(

@@ -1,0 +1,486 @@
+{
+  "n_replicates": 5,
+  "temperature": 0.7,
+  "summary": {
+    "TET2": {
+      "role": "Positive Control (Jung, Sci Adv 2024)",
+      "n": 5,
+      "cos_mean": -0.1128,
+      "cos_sd": 0.0456,
+      "stem_mean": 0.1095,
+      "stem_sd": 0.0523,
+      "exh_mean": 0.0216,
+      "exh_sd": 0.0113,
+      "ther_mean": 0.0879,
+      "ther_sd": 0.0495,
+      "s1_mean": -15.4,
+      "s1_sd": 18.12,
+      "runs": [
+        {
+          "rep": 1,
+          "elapsed_sec": 32.5,
+          "top_up_5": [
+            "IL7R",
+            "IGF1",
+            "PIK3IP1",
+            "TCF7",
+            "TXNIP"
+          ],
+          "top_down_5": [
+            "TUBA1B",
+            "STMN1",
+            "EMP3",
+            "VIM",
+            "ACTB"
+          ],
+          "clinical_reversal_cosine": -0.0738,
+          "clinical_reversal_pearson": -0.0872,
+          "delta_stemness": 0.1467,
+          "delta_exhaustion": 0.0414,
+          "delta_trm": 0.0138,
+          "delta_effector": 0.0,
+          "therapeutic_score": 0.1054,
+          "stage1_concordant": 51,
+          "stage1_discordant": 56,
+          "stage1_net_reversal": -5
+        },
+        {
+          "rep": 2,
+          "elapsed_sec": 31.46,
+          "top_up_5": [
+            "IGF1",
+            "LUM",
+            "PIK3IP1",
+            "FYB1",
+            "IL7R"
+          ],
+          "top_down_5": [
+            "LTB",
+            "GZMA",
+            "TUBA1B",
+            "STMN1",
+            "ACTB"
+          ],
+          "clinical_reversal_cosine": -0.0711,
+          "clinical_reversal_pearson": -0.0852,
+          "delta_stemness": 0.0858,
+          "delta_exhaustion": 0.0208,
+          "delta_trm": 0.0134,
+          "delta_effector": -0.0702,
+          "therapeutic_score": 0.065,
+          "stage1_concordant": 47,
+          "stage1_discordant": 50,
+          "stage1_net_reversal": -3
+        },
+        {
+          "rep": 3,
+          "elapsed_sec": 31.57,
+          "top_up_5": [
+            "IGF1",
+            "MDK",
+            "ECEL1",
+            "TM6SF1",
+            "PIGB"
+          ],
+          "top_down_5": [
+            "LTB",
+            "RPS5",
+            "RPLP0",
+            "RPL29",
+            "RPL15"
+          ],
+          "clinical_reversal_cosine": -0.127,
+          "clinical_reversal_pearson": -0.1409,
+          "delta_stemness": 0.0281,
+          "delta_exhaustion": 0.0153,
+          "delta_trm": 0.0134,
+          "delta_effector": 0.0253,
+          "therapeutic_score": 0.0128,
+          "stage1_concordant": 32,
+          "stage1_discordant": 32,
+          "stage1_net_reversal": 0
+        },
+        {
+          "rep": 4,
+          "elapsed_sec": 32.4,
+          "top_up_5": [
+            "IL7R",
+            "IGF1",
+            "PIK3IP1",
+            "TCF7",
+            "ZFP36L2"
+          ],
+          "top_down_5": [
+            "TUBA1B",
+            "GZMA",
+            "SRSF2",
+            "ETFB",
+            "SNRPC"
+          ],
+          "clinical_reversal_cosine": -0.1096,
+          "clinical_reversal_pearson": -0.1207,
+          "delta_stemness": 0.1496,
+          "delta_exhaustion": 0.0153,
+          "delta_trm": 0.0134,
+          "delta_effector": -0.0689,
+          "therapeutic_score": 0.1344,
+          "stage1_concordant": 28,
+          "stage1_discordant": 56,
+          "stage1_net_reversal": -28
+        },
+        {
+          "rep": 5,
+          "elapsed_sec": 31.42,
+          "top_up_5": [
+            "IL7R",
+            "IGF1",
+            "TCF7",
+            "PIK3IP1",
+            "EEF1A1"
+          ],
+          "top_down_5": [
+            "TUBA1B",
+            "UBE2C",
+            "RRM2",
+            "TYMS",
+            "COTL1"
+          ],
+          "clinical_reversal_cosine": -0.1825,
+          "clinical_reversal_pearson": -0.1966,
+          "delta_stemness": 0.1371,
+          "delta_exhaustion": 0.0153,
+          "delta_trm": 0.0134,
+          "delta_effector": 0.0046,
+          "therapeutic_score": 0.1218,
+          "stage1_concordant": 42,
+          "stage1_discordant": 83,
+          "stage1_net_reversal": -41
+        }
+      ]
+    },
+    "PTPN2": {
+      "role": "Top Novel Hit (Stage 1 #1)",
+      "n": 5,
+      "cos_mean": -0.1084,
+      "cos_sd": 0.0783,
+      "stem_mean": 0.0412,
+      "stem_sd": 0.0226,
+      "exh_mean": 0.0982,
+      "exh_sd": 0.062,
+      "ther_mean": -0.0571,
+      "ther_sd": 0.0736,
+      "s1_mean": 3.0,
+      "s1_sd": 31.56,
+      "runs": [
+        {
+          "rep": 1,
+          "elapsed_sec": 32.6,
+          "top_up_5": [
+            "IGLV2-8",
+            "PRDM1",
+            "CD27",
+            "RELB",
+            "TNFRSF4"
+          ],
+          "top_down_5": [
+            "TUBA1B",
+            "STMN1",
+            "RPS10",
+            "TAGLN2",
+            "TUBA1C"
+          ],
+          "clinical_reversal_cosine": -0.167,
+          "clinical_reversal_pearson": -0.1778,
+          "delta_stemness": 0.0331,
+          "delta_exhaustion": 0.1252,
+          "delta_trm": 0.0092,
+          "delta_effector": 0.0253,
+          "therapeutic_score": -0.0921,
+          "stage1_concordant": 46,
+          "stage1_discordant": 92,
+          "stage1_net_reversal": -46
+        },
+        {
+          "rep": 2,
+          "elapsed_sec": 31.73,
+          "top_up_5": [
+            "ACSS1",
+            "GIMAP7",
+            "TSHZ2",
+            "HIVEP3",
+            "MAGEF1"
+          ],
+          "top_down_5": [
+            "LTB",
+            "LGALS1",
+            "S100A10",
+            "S100A11",
+            "VIM"
+          ],
+          "clinical_reversal_cosine": 0.0196,
+          "clinical_reversal_pearson": 0.0111,
+          "delta_stemness": 0.0812,
+          "delta_exhaustion": 0.0665,
+          "delta_trm": 0.0467,
+          "delta_effector": 0.0006,
+          "therapeutic_score": 0.0147,
+          "stage1_concordant": 72,
+          "stage1_discordant": 34,
+          "stage1_net_reversal": 38
+        },
+        {
+          "rep": 3,
+          "elapsed_sec": 31.29,
+          "top_up_5": [
+            "IGHV3-33",
+            "TRBV12-3",
+            "PRF1",
+            "GNLY",
+            "GZMB"
+          ],
+          "top_down_5": [
+            "LTB",
+            "STMN1",
+            "VIM",
+            "S100A10",
+            "TUBA1B"
+          ],
+          "clinical_reversal_cosine": -0.1639,
+          "clinical_reversal_pearson": -0.1728,
+          "delta_stemness": 0.0331,
+          "delta_exhaustion": 0.109,
+          "delta_trm": 0.1864,
+          "delta_effector": 0.3267,
+          "therapeutic_score": -0.0759,
+          "stage1_concordant": 62,
+          "stage1_discordant": 45,
+          "stage1_net_reversal": 17
+        },
+        {
+          "rep": 4,
+          "elapsed_sec": 31.08,
+          "top_up_5": [
+            "ANXA1",
+            "PHLDA1",
+            "GNLY",
+            "TRAV39",
+            "CTLA4"
+          ],
+          "top_down_5": [
+            "LTB",
+            "VIM",
+            "RPS10",
+            "LGALS1",
+            "S100A4"
+          ],
+          "clinical_reversal_cosine": -0.0877,
+          "clinical_reversal_pearson": -0.0972,
+          "delta_stemness": 0.0254,
+          "delta_exhaustion": 0.1774,
+          "delta_trm": 0.0854,
+          "delta_effector": 0.111,
+          "therapeutic_score": -0.152,
+          "stage1_concordant": 58,
+          "stage1_discordant": 64,
+          "stage1_net_reversal": -6
+        },
+        {
+          "rep": 5,
+          "elapsed_sec": 31.38,
+          "top_up_5": [
+            "IGHV3-33",
+            "HSPA1A",
+            "HSPB1",
+            "GNLY",
+            "ZNF683"
+          ],
+          "top_down_5": [
+            "RPS10",
+            "TUBA1B",
+            "GAPDH",
+            "STMN1",
+            "PPIA"
+          ],
+          "clinical_reversal_cosine": -0.1431,
+          "clinical_reversal_pearson": -0.1512,
+          "delta_stemness": 0.0331,
+          "delta_exhaustion": 0.013,
+          "delta_trm": 0.1366,
+          "delta_effector": 0.2125,
+          "therapeutic_score": 0.02,
+          "stage1_concordant": 53,
+          "stage1_discordant": 41,
+          "stage1_net_reversal": 12
+        }
+      ]
+    },
+    "FOXO1": {
+      "role": "Negative / LoF Control (Jung, Nature 2024)",
+      "n": 5,
+      "cos_mean": -0.1269,
+      "cos_sd": 0.0761,
+      "stem_mean": 0.0248,
+      "stem_sd": 0.0185,
+      "exh_mean": 0.0187,
+      "exh_sd": 0.0095,
+      "ther_mean": 0.0061,
+      "ther_sd": 0.028,
+      "s1_mean": -6.6,
+      "s1_sd": 14.03,
+      "runs": [
+        {
+          "rep": 1,
+          "elapsed_sec": 31.48,
+          "top_up_5": [
+            "CCL20",
+            "CXCL1",
+            "CXCL8",
+            "C11ORF96",
+            "NFKBIA"
+          ],
+          "top_down_5": [
+            "C12ORF75",
+            "CRIP1",
+            "CISH",
+            "ACTB",
+            "PPP1CA"
+          ],
+          "clinical_reversal_cosine": -0.1607,
+          "clinical_reversal_pearson": -0.1688,
+          "delta_stemness": 0.0331,
+          "delta_exhaustion": 0.0121,
+          "delta_trm": 0.0134,
+          "delta_effector": 0.0253,
+          "therapeutic_score": 0.021,
+          "stage1_concordant": 41,
+          "stage1_discordant": 59,
+          "stage1_net_reversal": -18
+        },
+        {
+          "rep": 2,
+          "elapsed_sec": 31.43,
+          "top_up_5": [
+            "TOX2",
+            "GPX3",
+            "PCBP3",
+            "TSPAN32",
+            "ST3GAL2"
+          ],
+          "top_down_5": [
+            "TNFRSF4",
+            "TUBA1B",
+            "VIM",
+            "GAPDH",
+            "ENO1"
+          ],
+          "clinical_reversal_cosine": -0.021,
+          "clinical_reversal_pearson": -0.0334,
+          "delta_stemness": 0.0331,
+          "delta_exhaustion": 0.0152,
+          "delta_trm": -0.002,
+          "delta_effector": 0.0253,
+          "therapeutic_score": 0.0179,
+          "stage1_concordant": 48,
+          "stage1_discordant": 38,
+          "stage1_net_reversal": 10
+        },
+        {
+          "rep": 3,
+          "elapsed_sec": 33.39,
+          "top_up_5": [
+            "TOX2",
+            "SMIM24",
+            "MS4A6A",
+            "CREG1",
+            "UBTD1"
+          ],
+          "top_down_5": [
+            "LTB",
+            "VIM",
+            "PRDX2",
+            "TNFRSF4",
+            "S100A4"
+          ],
+          "clinical_reversal_cosine": -0.1203,
+          "clinical_reversal_pearson": -0.1307,
+          "delta_stemness": 0.0331,
+          "delta_exhaustion": 0.0153,
+          "delta_trm": 0.0134,
+          "delta_effector": 0.0253,
+          "therapeutic_score": 0.0178,
+          "stage1_concordant": 23,
+          "stage1_discordant": 19,
+          "stage1_net_reversal": 4
+        },
+        {
+          "rep": 4,
+          "elapsed_sec": 33.15,
+          "top_up_5": [
+            "NFKBIA",
+            "ZFP36L2",
+            "RPL41",
+            "DUSP1",
+            "ACP5"
+          ],
+          "top_down_5": [
+            "CRIP1",
+            "ENO1",
+            "TPI1",
+            "CLDND1",
+            "DYNLL1"
+          ],
+          "clinical_reversal_cosine": -0.2282,
+          "clinical_reversal_pearson": -0.2329,
+          "delta_stemness": -0.0082,
+          "delta_exhaustion": 0.0356,
+          "delta_trm": 0.0648,
+          "delta_effector": 0.04,
+          "therapeutic_score": -0.0438,
+          "stage1_concordant": 39,
+          "stage1_discordant": 62,
+          "stage1_net_reversal": -23
+        },
+        {
+          "rep": 5,
+          "elapsed_sec": 31.93,
+          "top_up_5": [
+            "CAPG",
+            "CYBA",
+            "PLAT",
+            "FRRS1L",
+            "SH2D6"
+          ],
+          "top_down_5": [
+            "LTB",
+            "CRIP1",
+            "RPS10",
+            "VIM",
+            "IL32"
+          ],
+          "clinical_reversal_cosine": -0.1043,
+          "clinical_reversal_pearson": -0.1162,
+          "delta_stemness": 0.0331,
+          "delta_exhaustion": 0.0153,
+          "delta_trm": 0.0024,
+          "delta_effector": 0.0253,
+          "therapeutic_score": 0.0178,
+          "stage1_concordant": 23,
+          "stage1_discordant": 29,
+          "stage1_net_reversal": -6
+        }
+      ]
+    }
+  },
+  "stat_tests": {
+    "TET2_vs_FOXO1": {
+      "p_cos_welch": 0.73356,
+      "p_stage1_welch": 0.417,
+      "p_stem_welch": 0.01912,
+      "p_ther_welch": 0.01693
+    },
+    "PTPN2_vs_FOXO1": {
+      "p_cos_welch": 0.71499,
+      "p_stage1_welch": 0.55901
+    }
+  }
+}
